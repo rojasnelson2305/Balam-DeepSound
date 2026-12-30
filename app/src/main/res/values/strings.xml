@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Balam DeepSound</string>
+    <string name="app_tagline">Esteganografía PCM local y cifrada</string>
+    <string name="badge_local_only">100% local · Sin nube</string>
+
+    <!-- Navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_convert">Convertir</string>
+    <string name="nav_hide">Ocultar</string>
+    <string name="nav_extract">Extraer</string>
+    <string name="nav_files">Archivos</string>
+
+    <!-- Inicio -->
+    <string name="action_convert_title">CONVERTIR AUDIO</string>
+    <string name="action_convert_subtitle">MP3, FLAC, M4A, AAC, OGG, OPUS a WAV PCM</string>
+    <string name="action_hide_title">OCULTAR ARCHIVOS</string>
+    <string name="action_hide_subtitle">Inserción LSB reversible con AES-256-GCM</string>
+    <string name="action_extract_title">EXTRAER ARCHIVOS</string>
+    <string name="action_extract_subtitle">Detecta, descifra y verifica con SHA-256</string>
+    <string name="action_files_title">MIS ARCHIVOS</string>
+    <string name="action_files_subtitle">Biblioteca WAV local y reproductor A/B</string>
+    <string name="section_recent_activity">Actividad reciente</string>
+    <string name="empty_recent_title">Sin operaciones todavía</string>
+    <string name="empty_recent_subtitle">Convierte una canción a WAV o esconde archivos para ver tu historial aquí.</string>
+
+    <!-- Común -->
+    <string name="cd_app_emblem">Emblema de Balam DeepSound</string>
+    <string name="cd_hero_wave">Espectro de onda violeta decorativo</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_cancel">Cancelar</string>
+    <string name="cd_play">Reproducir</string>
+    <string name="cd_pause">Pausar</string>
+    <string name="cd_volume">Control de volumen</string>
+    <string name="cd_delete">Eliminar</string>
+    <string name="cd_share">Compartir</string>
+    <string name="cd_export">Exportar</string>
+    <string name="cd_show_password">Mostrar u ocultar contraseña</string>
+</resources>

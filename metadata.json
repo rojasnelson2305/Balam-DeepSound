@@ -1,0 +1,6 @@
+{
+  "name": "Balam DeepSound",
+  "description": "Esteganografía de audio WAV PCM con cifrado AES-256-GCM, conversión de audio y verificación SHA-256 100% local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

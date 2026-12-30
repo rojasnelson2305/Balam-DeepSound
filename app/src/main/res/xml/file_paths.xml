@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path
+        name="balam_cache"
+        path="." />
+    <files-path
+        name="balam_files"
+        path="." />
+</paths>
